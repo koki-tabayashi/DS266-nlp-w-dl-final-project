@@ -1,0 +1,42 @@
+# FinMTEB + QLoRA Evaluation
+# Google Colab runtime: 2026.07
+# Python: 3.12.13
+
+# Benchmark
+mteb==1.36.33
+datasets==2.20.0
+fsspec==2024.5.0
+pytrec-eval-terrier==0.5.9
+
+# Embedding models and QLoRA
+transformers==5.13.1
+sentence-transformers==5.6.0
+peft==0.19.1
+accelerate==1.14.0
+bitsandbytes
+
+# Hugging Face
+huggingface-hub==1.23.0
+tokenizers==0.22.2
+safetensors==0.8.0
+sentencepiece==0.2.2
+
+# Data processing and evaluation
+numpy==2.0.2
+pandas==2.2.2
+scikit-learn==1.6.1
+scipy==1.16.3
+pyarrow==18.1.0
+
+# FinMTEB utilities
+Jinja2==3.1.6
+rich==13.9.4
+tqdm==4.67.3
+openai==2.45.0
+tiktoken==0.13.0
+jieba==0.42.1
+nltk==3.9.1
+protobuf==5.29.6
+
+# Excel export
+openpyxl==3.1.5
